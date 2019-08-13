@@ -7,7 +7,7 @@ git checkout master
 git rebase upstream/master
 git tag <version>
 ```
-where `<version>` is a semantic version, such as `0.4.1`.
+where `<version>` is a version, such as `0.4`.
 
 Build the wheel
 ```
@@ -19,11 +19,12 @@ Check that the build installs and is valid for PyPi
 conda create -n ci_watson_test python -y
 conda activate ci_watson_test
 pip install dist/*.whl
-pytest
+pytest --slow --bigdata
 conda deactivate
 twine check dist/*
 ```
-Then upload to PyPi
+Then push tag to Github and upload to PyPi
 ```
+git push --tags upstream
 twine upload dist/*.whl
 ```
