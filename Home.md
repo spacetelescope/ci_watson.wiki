@@ -7,6 +7,8 @@ git checkout master
 git rebase upstream/master
 git tag <version>
 ```
+where `<version>` is a semantic version, such as `0.4.1`.
+
 Build the wheel
 ```
 git clean -xdf
