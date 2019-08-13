@@ -28,3 +28,10 @@ Then push tag to Github and upload to PyPi
 git push --tags upstream
 twine upload dist/*.whl
 ```
+Annotate the release on Github
+
+https://github.com/spacetelescope/ci_watson/releases
+
+and then update the `astroconda` build recipe to point to the latest release
+
+https://github.com/astroconda/astroconda-contrib/blob/master/ci-watson/meta.yaml
