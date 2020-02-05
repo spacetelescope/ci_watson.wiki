@@ -5,7 +5,7 @@ Tag on local repo
 git fetch upstream
 git checkout master
 git rebase upstream/master
-git tag <version>
+git tag -a <version> -m "Tagging v<version>"
 ```
 where `<version>` is a version, such as `0.4`.
 
