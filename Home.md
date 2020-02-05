@@ -14,11 +14,14 @@ Build the wheel
 git clean -xdf
 python setup.py bdist_wheel
 ```
-Check that the build installs and is valid for PyPi
+Check that the build installs (with test dependencies)
 ```
 conda create -n ci_watson_test python -y
 conda activate ci_watson_test
-pip install dist/*.whl
+pip install dist/ci_watson-0.5-py3-none-any.whl[test]
+```
+Run the tests on installed version and check it is valid for PyPi
+```
 pytest --slow --bigdata
 conda deactivate
 twine check dist/*
