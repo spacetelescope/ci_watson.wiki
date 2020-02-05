@@ -20,7 +20,7 @@ Install the build (with test dependencies) into fresh conda environment
 ```
 conda create -n ci_watson_test python -y
 conda activate ci_watson_test
-pip install dist/ci_watson-0.4-py3-none-any.whl[test]
+pip install dist/ci_watson-<version>-py3-none-any.whl[test]
 ```
 Run the tests on installed version and check it is valid for PyPi
 ```
