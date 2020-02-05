@@ -11,6 +11,8 @@ where `<version>` is a version, such as `0.4`.
 
 Build the wheel
 ```
+umask 0022
+chmod -R a+Xr .
 git clean -xdf
 python -m pep517.build --binary .
 ```
