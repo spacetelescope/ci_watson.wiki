@@ -14,7 +14,7 @@ Build the wheel
 git clean -xdf
 python setup.py bdist_wheel
 ```
-Check that the build installs (with test dependencies)
+Install the build (with test dependencies) into fresh conda environment
 ```
 conda create -n ci_watson_test python -y
 conda activate ci_watson_test
