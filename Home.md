@@ -28,9 +28,9 @@ pytest --slow --bigdata
 conda deactivate
 twine check dist/*
 ```
-Then push tag to Github and upload to PyPi
+Then push the new tag (which is <version>) to Github and upload to PyPi
 ```
-git push --tags upstream
+git push upstream <version>
 twine upload dist/*.whl
 ```
 Annotate the release on Github
