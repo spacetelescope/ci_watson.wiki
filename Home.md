@@ -12,7 +12,7 @@ where `<version>` is a version, such as `0.4`.
 Build the wheel
 ```
 git clean -xdf
-python setup.py bdist_wheel
+python -m pep517.build --binary .
 ```
 Install the build (with test dependencies) into fresh conda environment
 ```
